@@ -1,1 +1,2 @@
-Welcome to the Bikini_Android wiki!
+- 회의 일지
+    - 21/05/07
