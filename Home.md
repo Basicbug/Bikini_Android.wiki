@@ -1,2 +1,2 @@
 - 회의 일지
-    - 21/05/07
+    - [21/05/07](https://github.com/Basicbug/Bikini_Android/wiki/21-05-07)
