@@ -1,6 +1,6 @@
 **Android**
-- A
-- B
+- 로그인 기능
+- Grouping
 
 **Backend**
 - OAuth 로그인 기능
